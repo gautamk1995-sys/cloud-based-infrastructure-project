@@ -1,0 +1,2 @@
+Sample Cloud Architecture:
+Users -> Internet -> Cloud Server -> Database -> Backup System
